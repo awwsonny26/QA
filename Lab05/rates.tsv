@@ -1,0 +1,4 @@
+Mode	Receiver_Mbps	Retransmits	Jitter_ms	Lost	Datagrams
+steady	72.001	0			
+large	48.060		0.00635	0	647
+small	47.992		0.00194	0	41996

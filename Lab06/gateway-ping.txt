@@ -1,0 +1,7 @@
+PING 10.35.62.20 (10.35.62.20) from 10.35.62.1 lan6: 56(84) bytes of data.
+64 bytes from 10.35.62.20: icmp_seq=1 ttl=64 time=0.165 ms
+64 bytes from 10.35.62.20: icmp_seq=2 ttl=64 time=0.171 ms
+
+--- 10.35.62.20 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1042ms
+rtt min/avg/max/mdev = 0.165/0.168/0.171/0.003 ms

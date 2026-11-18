@@ -1,0 +1,34 @@
+frame.number	eth.src	eth.dst	ip.src	ip.dst	tcp.srcport	tcp.dstport	tcp.flags	udp.srcport	udp.dstport	dhcp.option.dhcp	arp.opcode	icmp.type	http.request.method	http.response.code	dns.id	dns.flags.response	dns.qry.name	dns.a
+1	1e:f5:c4:b3:f8:48	ff:ff:ff:ff:ff:ff	0.0.0.0	255.255.255.255				68	67	1								
+2	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	10.35.62.1	10.35.62.20								8						
+3	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	10.35.62.1	10.35.62.20				67	68	2								
+4	1e:f5:c4:b3:f8:48	ff:ff:ff:ff:ff:ff	0.0.0.0	255.255.255.255				68	67	3								
+5	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	10.35.62.1	10.35.62.20				67	68	5								
+6	1e:f5:c4:b3:f8:48	ff:ff:ff:ff:ff:ff									1							
+7	1e:f5:c4:b3:f8:48	ff:ff:ff:ff:ff:ff									1							
+8	1e:f5:c4:b3:f8:48	ff:ff:ff:ff:ff:ff									1							
+9	1e:f5:c4:b3:f8:48	ff:ff:ff:ff:ff:ff									1							
+10	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	10.35.62.1	10.35.62.20								8						
+11	1e:f5:c4:b3:f8:48	ff:ff:ff:ff:ff:ff									1							
+12	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48									2							
+13	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	10.35.62.1								0						
+14	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48									1							
+15	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad									2							
+16	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	10.35.62.1	10.35.62.20								8						
+17	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	10.35.62.1								0						
+18	1e:f5:c4:b3:f8:48	ff:ff:ff:ff:ff:ff									1							
+19	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48									2							
+20	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	198.18.61.2	58412	8062	0x0002											
+21	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	198.18.61.2	10.35.62.20	8062	58412	0x0012											
+22	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	198.18.61.2	58412	8062	0x0010											
+23	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	198.18.61.2	58412	8062	0x0018						GET					
+24	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	198.18.61.2	10.35.62.20	8062	58412	0x0010											
+25	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	198.18.61.2	10.35.62.20	8062	58412	0x0018											
+26	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	198.18.61.2	58412	8062	0x0010											
+27	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	198.18.61.2	10.35.62.20	8062	58412	0x0018							200				
+28	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	198.18.61.2	58412	8062	0x0010											
+29	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	198.18.61.2	10.35.62.20	8062	58412	0x0011											
+30	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	198.18.61.2	58412	8062	0x0011											
+31	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	198.18.61.2	10.35.62.20	8062	58412	0x0010											
+32	1e:f5:c4:b3:f8:48	be:da:7f:b2:ad:ad	10.35.62.20	198.18.61.2				32817	53						0xe6cb	False	inventory.qa.test	
+33	be:da:7f:b2:ad:ad	1e:f5:c4:b3:f8:48	198.18.61.2	10.35.62.20				53	32817						0xe6cb	True	inventory.qa.test	192.0.2.69

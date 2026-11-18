@@ -1,0 +1,12 @@
+lan6	tcp.flags.syn == 1	20
+21
+lan6	http.request.method == "GET"	23
+lan6	http.response.code == 200	27
+lan6	dns.flags.response == 0	32
+lan6	dns.flags.response == 1 && dns.a == 192.0.2.69	33
+wan6	tcp.flags.syn == 1	1
+2
+wan6	http.request.method == "GET"	4
+wan6	http.response.code == 200	8
+wan6	dns.flags.response == 0	13
+wan6	dns.flags.response == 1 && dns.a == 192.0.2.69	14

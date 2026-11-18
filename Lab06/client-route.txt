@@ -1,0 +1,2 @@
+default via 10.35.62.1 dev cl6 proto dhcp src 10.35.62.20 metric 1006 
+10.35.62.0/24 dev cl6 proto dhcp scope link src 10.35.62.20 metric 1006 

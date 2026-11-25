@@ -1,0 +1,14 @@
+0.00–1.00 s | 1.750 MiB | 14.678 Mbit/s | transfer <= 2 MiB, bitrate <= 20 Mbit/s
+1.00–2.00 s | 1.625 MiB | 13.632 Mbit/s | transfer <= 2 MiB, bitrate <= 20 Mbit/s
+2.00–3.00 s | 1.750 MiB | 14.677 Mbit/s | transfer <= 2 MiB, bitrate <= 20 Mbit/s
+F
+=================================== FAILURES ===================================
+______________________ test_connection_and_every_interval ______________________
+test_intervals.py:22: in test_connection_and_every_interval
+    assert not misses, f"intervals outside limits: {misses}"
+E   AssertionError: intervals outside limits: [(0, ['transfer <= 2 MiB', 'bitrate <= 20 Mbit/s']), (1.000156, ['transfer <= 2 MiB', 'bitrate <= 20 Mbit/s']), (2.000152, ['transfer <= 2 MiB', 'bitrate <= 20 Mbit/s'])]
+E   assert not [(0, ['transfer <= 2 MiB', 'bitrate <= 20 Mbit/s']), (1.000156, ['transfer <= 2 MiB', 'bitrate <= 20 Mbit/s']), (2.000152, ['transfer <= 2 MiB', 'bitrate <= 20 Mbit/s'])]
+-- generated xml file: evidence/limited.xml --
+=========================== short test summary info ============================
+FAILED test_intervals.py::test_connection_and_every_interval - AssertionError...
+1 failed, 3 deselected in 3.22s

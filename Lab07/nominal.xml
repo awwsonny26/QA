@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="4" time="3.219"><testcase classname="test_intervals" name="test_strict_limits[2097152-25000000-rejects0]" time="0.000" /><testcase classname="test_intervals" name="test_strict_limits[2097153-20000000-rejects1]" time="0.000" /><testcase classname="test_intervals" name="test_strict_limits[2097153-20000001-rejects2]" time="0.000" /><testcase classname="test_intervals" name="test_connection_and_every_interval" time="3.211" /></testsuite></testsuites>

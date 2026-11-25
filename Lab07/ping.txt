@@ -1,0 +1,7 @@
+PING 198.18.57.2 (198.18.57.2) from 198.18.57.1 a7: 56(84) bytes of data.
+64 bytes from 198.18.57.2: icmp_seq=1 ttl=64 time=0.229 ms
+64 bytes from 198.18.57.2: icmp_seq=2 ttl=64 time=0.121 ms
+
+--- 198.18.57.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1059ms
+rtt min/avg/max/mdev = 0.121/0.175/0.229/0.054 ms

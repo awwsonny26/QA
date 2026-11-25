@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.011"><testcase classname="test_intervals" name="test_connection_and_every_interval" time="0.001"><failure message="AssertionError: unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Connection refused&#10;assert 1 == 0&#10; +  where 1 = CompletedProcess(args=['iperf3', '-c', '127.0.0.1', '-p', '5267', '-t', '3', '-i', '1', '-J', '-b', '36M'], returncode... - server may have stopped running or use a different port, firewall issue, etc.: Connection refused&quot;\n}\n', stderr='').returncode">test_intervals.py:17: in test_connection_and_every_interval
+    assert iperf_client.returncode == 0, json.loads(iperf_client.stdout).get("error", iperf_client.stderr)
+E   AssertionError: unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Connection refused
+E   assert 1 == 0
+E    +  where 1 = CompletedProcess(args=['iperf3', '-c', '127.0.0.1', '-p', '5267', '-t', '3', '-i', '1', '-J', '-b', '36M'], returncode... - server may have stopped running or use a different port, firewall issue, etc.: Connection refused"\n}\n', stderr='').returncode</failure></testcase></testsuite></testsuites>

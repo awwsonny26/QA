@@ -1,0 +1,12 @@
+F
+=================================== FAILURES ===================================
+______________________ test_connection_and_every_interval ______________________
+test_intervals.py:17: in test_connection_and_every_interval
+    assert iperf_client.returncode == 0, json.loads(iperf_client.stdout).get("error", iperf_client.stderr)
+E   AssertionError: unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Connection refused
+E   assert 1 == 0
+E    +  where 1 = CompletedProcess(args=['iperf3', '-c', '127.0.0.1', '-p', '5267', '-t', '3', '-i', '1', '-J', '-b', '36M'], returncode... - server may have stopped running or use a different port, firewall issue, etc.: Connection refused"\n}\n', stderr='').returncode
+-- generated xml file: evidence/refused.xml --
+=========================== short test summary info ============================
+FAILED test_intervals.py::test_connection_and_every_interval - AssertionError...
+1 failed, 3 deselected in 0.01s

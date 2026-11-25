@@ -1,0 +1,6 @@
+...0.00–1.00 s | 4.375 MiB | 36.693 Mbit/s | PASS
+1.00–2.00 s | 4.250 MiB | 35.651 Mbit/s | PASS
+2.00–3.00 s | 4.250 MiB | 35.647 Mbit/s | PASS
+.
+-- generated xml file: evidence/nominal.xml --
+4 passed in 3.22s
